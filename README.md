@@ -11,4 +11,4 @@ A simple bash script to import/export a prestashop database to/from prestashop r
 - `ps-db-sync -i` to import the database from /prestashop/website/directory/dump.sql (note: the script will export a dump.sql.bkp before importing the database)
 
 # Author:
-ps-db-sync is written by Alfio Salanitri www.alfiosalanitri.it and are licensed under the terms of the GNU General Public License, version 2 or higher.
+ps-db-sync is written by Alfio Salanitri www.alfiosalanitri.it and is licensed under the [MIT License](LICENSE).
